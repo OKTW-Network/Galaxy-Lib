@@ -1,2 +1,4 @@
-jdk:
-  - openjdk21
+# JitPack ignores an unknown jdk: value and falls back to Java 8.
+before_install:
+  - sdk install java 25-open
+  - sdk use java 25-open
